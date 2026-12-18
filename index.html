@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Kan (Poh Yi) – Portfolio</title>
+<meta name="description" content="Cara Kan, learning designer. Case studies, a full CPD workshop deck and career history.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1a20);--ink:light-dark(#10222a,#eaf2f4);--soft:light-dark(#4d6470,#a9c0c8);
+--plum:light-dark(#0f3b4c,#0b2c39);--plum2:light-dark(#eef5f7,#10303b);--gold:#7fd1d9;--coral:light-dark(#e2553b,#ff7a66);--line:light-dark(#d8e6ea,#24414c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,60px);font-weight:800}
+h2{font-size:clamp(30px,4.2vw,44px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
+nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font-family:Outfit;font-size:18px;margin-right:auto}
+nav a{text-decoration:none;opacity:.85;font-size:15px}nav a:hover{opacity:1;text-decoration:underline}
+.hero{background:linear-gradient(115deg,var(--plum) 0 62%,#14506a 62% 100%);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero p{color:#cfe3e8;font-size:19px}
+.tag{display:inline-block;background:var(--gold);color:#0b2c39;font-weight:600;border-radius:99px;padding:4px 14px;margin:0 8px 8px 0;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.stats div{border-top:3px solid var(--gold);padding-top:8px}
+.stats strong{display:block;font-family:Outfit;font-size:34px;line-height:1}
+.stats span{font-size:14px;color:#cfe3e8}
+.me{margin:0;justify-self:center;position:relative;max-width:300px;width:100%}.me img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:16px 16px 0 #e2553b}.me figcaption{position:absolute;left:-14px;bottom:28px;background:#fff;color:#10222a;padding:10px 16px;border-radius:10px;box-shadow:0 6px 20px rgba(5,30,40,.25)}.me figcaption b{display:block;font-family:Outfit;font-size:18px}.me figcaption span{font-size:14px;color:#4d6470}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.me{max-width:220px;order:-1}.me figcaption{left:8px}}
+section{padding:72px 0}
+.alt{background:var(--plum2)}
+.lead{font-size:19px;color:var(--soft)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding:40px 0;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0}.case.one{grid-template-columns:minmax(0,1fr)}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
+.kicker{color:var(--coral);font-weight:600;font-size:15px;margin-bottom:6px}
+.case ul,.case ol{padding-left:20px;margin:0 0 1em}.case li{margin-bottom:4px}
+.result{background:var(--gold);color:#0b2c39;padding:10px 14px;border-radius:8px;font-weight:600;max-width:68ch}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 18px 46px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--plum);color:#fff;font:700 15px/32px Outfit;text-align:center}
+.steps li::after{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{display:block}
+.steps span{color:var(--soft);font-size:15px}
+.deck{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px}
+.shot{flex:0 0 min(760px,92%);scroll-snap-align:start;width:min(760px,92%);height:auto;aspect-ratio:16/9;border-radius:10px;box-shadow:0 4px 18px rgba(5,30,40,.15);background:#e7e7e7}
+.deckbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}
+button,.btn{font:600 16px "Source Sans 3";min-height:44px;min-width:44px;padding:0 18px;border-radius:99px;border:2px solid var(--plum);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+@media(prefers-color-scheme:dark){button,.btn{border-color:var(--gold)}}
+.btn{margin-left:auto}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:14px;color:var(--soft)}
+.jobs{display:grid;gap:0}
+.job{display:grid;grid-template-columns:11em minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.job time{color:var(--soft);font-size:15px}
+.job p{margin:4px 0 0;font-size:16px}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr);gap:2px}.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.btn{margin-left:0}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--plum);color:#fff;padding:56px 0}
+footer p{color:#cfe3e8}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
+.contact div{border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:12px 14px}
+.contact span{display:block;font-size:13px;color:#a9c8d0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
+.what{border-top:6px solid var(--coral);background:var(--plum2);border-radius:12px;padding:24px}
+.what h3{font-size:24px}.what p{font-size:16px}
+.what ul{padding-left:18px;margin:0 0 14px;font-size:16px}
+.what button{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 10px}
+.chips button[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.flow{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:f}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow li{counter-increment:f;border-top:3px solid var(--gold);padding-top:10px}
+.flow li::before{content:counter(f);font:800 30px/1 Outfit;color:var(--coral);display:block;margin-bottom:6px}
+.flow b{display:block;font-family:Outfit;font-size:19px}.flow span{font-size:15px;color:var(--soft)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tools span{border:1px solid var(--line);border-radius:99px;padding:4px 14px;font-size:15px}
+.inroom{margin:0 0 36px;max-width:760px}.inroom img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 4px 18px rgba(5,30,40,.15)}.inroom figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Cara Kan (Poh Yi)</b><a href="#what">What I do</a><a href="#work">Case studies</a><a href="#how">How I work</a><a href="#slides">Workshop deck</a><a href="#career">Career</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<h1>I design learning that people actually adopt.</h1>
+<p>Learning designer with 10+ years in education. I spent seven years teaching at an international school (International Baccalaureate primary and middle years curriculum), then moved into university management in 2023. I learn new areas fast, and I design the staff training, workshops and online courses that help people put new rules and new technology into practice.</p>
+<div><span class="tag">Learning &amp; instructional design</span><span class="tag">Customer success</span><span class="tag">Change management</span></div>
+<div class="stats">
+<div><strong>26</strong><span>faculty AI trainers trained across 6 faculties</span></div>
+<div><strong>60 h</strong><span>staff CPD organised in 2025–26</span></div>
+<div><strong>85+</strong><span>curriculum submissions reviewed since July 2023</span></div>
+</div>
+</div>
+<figure class="me"><img src="photo.jpg" alt="Portrait of Cara Kan" width="640" height="800"><figcaption><b>Cara Kan (Poh Yi)</b><span>Learning designer · Academic Affairs Manager</span></figcaption></figure>
+</div></header>
+
+<section id="what"><div class="wrap">
+<h2>What I do</h2>
+<p class="lead">Three strengths, one thread: I help people learn something new and keep using it.</p>
+<div class="three">
+<div class="what"><h3>Design learning</h3><p>Outcome-based workshops, onboarding and self-paced online courses for adults.</p><ul><li>14 self-paced Moodle modules</li><li>60+ hours of staff CPD organised each year</li><li>A 26-person train-the-trainer network</li></ul><button data-f="ld">See learning design work</button></div>
+<div class="what"><h3>Help customers succeed</h3><p>I run services people rely on, and make sure they can use new tools with confidence.</p><ul><li>Recognition-of-prior-learning service, end to end</li><li>Curriculum review service with faculties as clients</li><li>Hands-on tool training: NotebookLM, Claude, Google Flow</li></ul><button data-f="cs">See customer success work</button></div>
+<div class="what"><h3>Lead change</h3><p>I turn new rules and new technology into everyday practice across a whole organisation.</p><ul><li>University-wide AI rollout, team gold medal</li><li>New national curriculum requirement, every faculty mapped</li><li>Guidelines, SOPs and follow-up support</li></ul><button data-f="ch">See change work</button></div>
+</div>
+</div></section>
+
+<section id="work" class="alt"><div class="wrap">
+<h2>Case studies</h2>
+<p class="lead">Six pieces of work from my current role at a private university in Malaysia.</p>
+<div class="chips" role="group" aria-label="Filter case studies"><button data-f="all" aria-pressed="true">All</button><button data-f="ld" aria-pressed="false">Learning design</button><button data-f="cs" aria-pressed="false">Customer success</button><button data-f="ch" aria-pressed="false">Change management</button></div>
+<div id="cases"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How I work</h2>
+<p class="lead">The same five steps, whether the audience is lecturers, applicants or a whole university.</p>
+<ol class="flow">
+<li><b>Listen</b><span>Find out what people need and what is getting in their way</span></li>
+<li><b>Design</b><span>Set clear outcomes, then plan activities and checks around them</span></li>
+<li><b>Build</b><span>Workshops, self-paced modules, guides, templates and SOPs</span></li>
+<li><b>Launch and support</b><span>Train the trainers, run follow-up sessions, answer questions fast</span></li>
+<li><b>Review</b><span>Use feedback and results to improve the next run</span></li></ol>
+<div class="tools"><span>Moodle</span><span>Google Workspace</span><span>NotebookLM</span><span>Claude</span><span>Gemini</span><span>Google Flow</span></div>
+</div></section>
+
+<section id="slides" class="alt"><div class="wrap">
+<h2>From my workshops</h2>
+<p class="lead">Google Flow: Creative AI Studio. A full CPD workshop deck I designed and delivered (December 2026, 32 slides).</p>
+<div class="deck" id="deck" tabindex="0" aria-label="Google Flow workshop slides"></div>
+<div class="deckbar"><button id="prev" aria-label="Previous slide">←</button><button id="next" aria-label="Next slide">→</button><span class="note" id="count"></span><a class="btn" href="slides/google-flow-workshop.pdf" target="_blank" rel="noopener">Open the full deck (PDF)</a></div>
+</div></section>
+
+<section id="career"><div class="wrap grid2">
+<div>
+<h2>Career</h2>
+<div class="jobs" id="jobs"></div>
+</div>
+<div>
+<h2>Education</h2>
+<div class="jobs" id="edu"></div>
+<h3 style="margin-top:32px">Recent professional development</h3>
+<ul>
+<li>MQA workshop: Malaysian Qualifications Framework 2nd edition (VBE &amp; ESD)</li>
+<li>Claude AI Masterclass (2026)</li>
+<li>IB PYP Building for the Future, Category 3 (2021)</li>
+<li>82 CPD hours in Jan–Oct 2025; 50 in Jan–Oct 2026</li>
+</ul>
+</div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p>Open to learning designer, instructional designer, customer success and change management roles.</p>
+<div class="contact">
+<div><span>Email</span><a href="mailto:pohyi.kan@gmail.com">pohyi.kan@gmail.com</a></div>
+<div><span>LinkedIn</span><a href="https://www.linkedin.com/in/pohyi-kan-311276141/">linkedin.com/in/pohyi-kan-311276141</a></div>
+<div><span>Based in</span>Malaysia</div>
+</div>
+</div></footer>
+
+<script>
+{
+const cases=[
+{f:["ld","ch"],k:"Learning design · Change",t:"Rolling out AI in teaching across a university",
+p:"Students were already using generative AI, but few lecturers used it for teaching or assessment. A five-person team, including me, built a staged, university-wide model.",
+li:["Wrote a framework for generative AI in teaching and learning (Aug 2025)","Turned it into a practical AI in Higher Education playbook (Sep 2025)","Built 6 self-paced Moodle modules in under a month","Ran a train-the-trainer workshop that produced 26 faculty trainers","Kept adoption going with tool workshops: NotebookLM, Claude AI, Google Flow"],
+r:"Gold Medal, VICE'25 international innovation competition (Nov 2025)",
+v:`<h3>How the rollout cascades</h3><ol class="steps">
+<li><b>Framework</b><span>What's allowed, and where to start</span></li>
+<li><b>Playbook</b><span>Practical uses by teaching task</span></li>
+<li><b>Self-paced modules</b><span>6 modules any lecturer can take</span></li>
+<li><b>Train the trainer</b><span>26 trainers, 2-day workshop</span></li>
+<li><b>Faculty cascade</b><span>Each of 6 faculties trains its own staff</span></li></ol>`},
+{f:["ld"],k:"Learning design",t:"Designing self-paced Moodle courses",
+p:"Live sessions can't reach every new lecturer, programme leader or student, so I design courses people take at their own pace in Moodle, the university's learning management system.",
+li:["Built 14 self-paced staff modules since 2025, plus revised onboarding modules in 2023","Designed a student module on using generative AI responsibly: ethics, accuracy and bias, fact-checking with SIFT, and citing AI in APA style","Lecturers walk through the student module as students first, so they can guide their classes","Tested Moodle plugins with IT before the platform upgrade, then co-ran training on the new version"],
+r:"All 8 programme-leader modules ready by the end of Q1 2026",
+v:`<h3>Courses I built in Moodle</h3><ol class="steps">
+<li><b>Staff onboarding (revised)</b><span>New academic staff · 2023</span></li>
+<li><b>Online registration</b><span>Adult learners, credit-award service · 2023</span></li>
+<li><b>AI integration in education, 6 modules</b><span>Academic staff · 2025</span></li>
+<li><b>Using generative AI responsibly</b><span>Students · 2025, updated 2026</span></li>
+<li><b>Programme leader training, 8 modules</b><span>Programme leaders · 2026</span></li></ol>`},
+{f:["cs","ch"],k:"Customer success · Change",t:"Building a recognition-of-prior-learning service",
+p:"Working adults can earn course credit (APEL.C) or postgraduate entry (APEL.A) for what they already know. As Manager of the university's APEL Centre, I set up both services and run them from first enquiry to final outcome.",
+li:["Wrote the guidelines, SOPs and applicant handbooks for both services","Built online registration in the LMS and an applicant-tracking dashboard","Run an annual continuous-improvement review with learner and faculty feedback"],
+r:"",
+v:`<h3>The applicant journey</h3><ol class="steps">
+<li><b>Enquiry</b><span>Answered within 7 working days</span></li>
+<li><b>Eligibility screening</b><span>Online form, checked against criteria</span></li>
+<li><b>Registration</b><span>Handbook, forms and LMS enrolment</span></li>
+<li><b>Assessment</b><span>Faculty assessors and moderators appointed</span></li>
+<li><b>Outcome and review</b><span>Result, appeal route, yearly CQI</span></li></ol>`},
+{f:["ld","ch"],k:"Learning design · Change",t:"Bringing a new curriculum requirement into every faculty",
+p:"The national qualifications framework added Values-Based Education (VBE) and Education for Sustainable Development (ESD). I turned the regulator's guidance into a process every faculty used.",
+li:["Designed a course-review template and piloted it with all faculties","Trained faculty representatives, then wrote university guidelines","Ran hands-on workshops so programme leaders could record VBE and ESD in course documents"],
+r:"",
+v:""},
+{f:["ld","cs"],k:"Learning design · Customer success",t:"Running professional learning for academic staff",
+p:"I plan and run continuing professional development (CPD) for academic staff, including onboarding every new lecturer.",
+li:["Onboarding course on Google Workspace for teaching, every quarter (13 sessions in two years)","8 self-paced Moodle modules for programme leaders, plus 6 AI modules","Workshops I designed: NotebookLM, Claude AI, Shared Drive, writing MCQs, generative AI for educators","Converted 27 resources into Open Educational Resources (2025), co-supervised 15 more (2026)"],
+r:"123.5 hours of staff CPD organised over two years",
+v:`<figure class="inroom" style="margin:0"><img src="workshop.jpg" alt="Cara Kan presenting to academic staff at laptops, with a custom AI chatbot builder on the screen behind her" width="1152" height="864" loading="lazy"><figcaption>Leading a hands-on AI workshop for academic staff: building a custom chatbot, step by step.</figcaption></figure>`},
+{f:["cs"],k:"Customer success",t:"Running a fast, reliable curriculum review service",
+p:"Faculties submit new programmes and curriculum changes for review before the Academic Board. Slow feedback holds up approvals, so I treat each faculty as a client.",
+li:["Check outcomes, course mapping and structure against national standards","Write a clear preliminary review report with suggested fixes","Draft minutes and change summaries, then follow up until revisions close"],
+r:"85+ submissions reviewed since July 2023",
+v:`<h3>How a review runs</h3><ol class="steps">
+<li><b>Submission</b><span>Faculty sends a new programme or curriculum change</span></li>
+<li><b>Standards check</b><span>Outcomes, mapping and structure against national standards</span></li>
+<li><b>Review report</b><span>Preliminary report with suggested fixes</span></li>
+<li><b>Academic Board</b><span>Minutes and change summaries drafted</span></li>
+<li><b>Follow-up</b><span>Until every revision is closed</span></li></ol>`}
+];
+document.getElementById('cases').innerHTML=cases.map((c,i)=>`<article class="case${c.v?'':' one'}" data-f="${c.f.join(' ')}"><div><div class="kicker">${i+1} · ${c.k}</div><h3 style="font-size:28px">${c.t}</h3><p>${c.p}</p><ul>${c.li.map(x=>`<li>${x}</li>`).join('')}</ul>${c.r?`<p class="result">${c.r}</p>`:''}</div>${c.v?`<div class="panel">${c.v}</div>`:''}</article>`).join('');
+
+const setF=f=>{document.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));let n=0;document.querySelectorAll('#cases .case').forEach(a=>{const on=f==='all'||a.dataset.f.split(' ').includes(f);a.hidden=!on;if(on){a.style.borderTop=n?'':'0';n++}})};
+document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>setF(b.dataset.f));
+document.querySelectorAll('.what button').forEach(b=>b.onclick=()=>{setF(b.dataset.f);document.getElementById('work').scrollIntoView()});
+const deck=document.getElementById('deck');
+deck.innerHTML=Array.from({length:32},(_,i)=>{const n=String(i+1).padStart(2,'0');return `<img class="shot" src="slides/flow/s-${n}.jpg" width="1280" height="720" loading="lazy" alt="Google Flow workshop, slide ${i+1} of 32">`}).join('');
+const items=[...deck.children];let cur=0;
+const cnt=document.getElementById('count');
+const go=n=>{cur=Math.max(0,Math.min(items.length-1,n));deck.scrollTo({left:items[cur].offsetLeft-deck.offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});cnt.textContent=`${cur+1} of ${items.length}`};
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+deck.addEventListener('scroll',()=>{const x=deck.scrollLeft;let b=0,d=1e9;items.forEach((it,i)=>{const dd=Math.abs(it.offsetLeft-deck.offsetLeft-x);if(dd<d){d=dd;b=i}});cur=b;cnt.textContent=`${cur+1} of ${items.length}`},{passive:true});
+cnt.textContent=`1 of ${items.length}`;
+
+const jobs=[
+["Jul 2023 – now","Manager, Academic Affairs Division","Quest International University, Ipoh. Curriculum advisory, staff CPD, academic policy and SOPs, recognition-of-prior-learning centre."],
+["Apr 2021 – 2023","PYP Coordinator","Fairview International School, Ipoh. Led the team to a successful IB evaluation visit; ran curriculum review and teacher development."],
+["Aug 2016 – Mar 2021","Teacher, PYP and MYP","Fairview International School, Ipoh. Concept-based inquiry teaching; rewrote the music scope and sequence."],
+["May 2013 – Apr 2016","Music Teacher","Cristofori Music, Singapore."],
+["Oct 2012 – Apr 2013","Audit Associate","BDO Malaysia."]];
+document.getElementById('jobs').innerHTML=jobs.map(([d,t,p])=>`<div class="job"><time>${d}</time><div><b>${t}</b><p>${p}</p></div></div>`).join('');
+const edu=[["In progress","Master of Education, Learning Design and Technology","Asia Pacific University of Technology & Innovation (APU)"],["2019","Postgraduate Diploma in Education (IB)","University College Fairview"],["2013","Bachelor of Commerce (Hons) Accounting","Universiti Tunku Abdul Rahman"]];
+document.getElementById('edu').innerHTML=edu.map(([d,t,p])=>`<div class="job"><time>${d}</time><div><b>${t}</b>${p?`<p>${p}</p>`:''}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
